@@ -19,18 +19,18 @@ La plateforme en cours de développement est un espace permettant de gérer les 
 
 **Fonctionnalités développées**
 
-* Partie utilisateur :
+### Partie utilisateur :
 - Inscription de l'utilisateur
 - Mot de passe oublié
 - Connexion utilisateur
 
-* Partie Candidature
+### Partie Candidature
 - Renseignement des informations d'une candidature
 - Liste des stages
 - Liste des diplomes
 - Ajout de pièces jointes (CV, lettre de motivation...)
 
-* Partie gestionnaire
+### Partie gestionnaire
 - Création de compte gestionnaire
 - Liste des candidatures soumises
 - Détail de chaque candidature 
