@@ -10,6 +10,7 @@ La plateforme en cours de développement est un espace permettant de gérer les 
 
 - PHP et Laravel (framework PHP basé sur Symphony)
 - HTML, CSS, JQuery (Javascript)
+- WAMP : Apache, Mysql, PHP 
 - MySQL
 - GitHub
 - VMWare : nous avons récupéré une image Ubuntu avec Redmine d'installé 
@@ -18,5 +19,20 @@ La plateforme en cours de développement est un espace permettant de gérer les 
 
 **Fonctionnalités développées**
 
+*Partie utilisateur :
+- Inscription de l'utilisateur
+- Mot de passe oublié
+- Connexion utilisateur
+
+*Partie Candidature
+- Renseignement des informations d'une candidature
+- Liste des stages
+- Liste des diplomes
+- Ajout de pièces jointes (CV, lettre de motivation...)
+
+*Partie gestionnaire
+- Création de compte gestionnaire
+- Liste des candidatures soumises
+- Détail de chaque candidature 
 
 **Reste à faire**
