@@ -17,7 +17,7 @@ La plateforme en cours de développement est un espace permettant de gérer les 
 - Redmine et l'utilisation de ses web services à disposition
 - SublimeText (éditeur texte)
 
-### Fonctionnalités développées**
+### Fonctionnalités développées
 
 **Partie utilisateur :**
 - Inscription de l'utilisateur
