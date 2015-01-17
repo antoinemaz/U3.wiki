@@ -11,7 +11,8 @@
 - Configuration du de la base de données avec le projet : application\app\config\database.php
 - Désactivation du mode Debug du projet : application\app\config\app.php
 - Configuration du SMTP pour l'envoi des mails automatiques : application\app\config\database.php, attention, l'envoi de mail ne marche pas avec le proxy de l'université
-- Configuration des propriétés de l'application : .\properties.ini .
+- Configuration des propriétés de l'application : .\properties.ini . 
+
 - Première connexion avec l'admin : mail -> admin@admin.fr, mot de passe : adminpwd. ATTENTION : Changer tout de suite votre mot de passe avec ce compte.
 
 3) S'assurer du fonctionnement d'envoi de Candidature vers Redmine. Pour cela, il faut :
