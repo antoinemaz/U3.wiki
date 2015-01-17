@@ -5,4 +5,23 @@
 - Activation rewrite : a2enmod rewrite
 - Ajout de l'AllowOverride dans le fichier de configuration du site
 
-2) 
+2) Installation de l'application :
+- Récupération des sources du projet
+- Script SQL à executer : ./U3.sql
+- Configuration du de la base de données avec le projet : \U3\application\app\config\database.php
+- Désactivation du mode Debug du projet : \U3\application\app\config\app.php
+- Configuration du SMTP pour l'envoi des mails automatiques : \U3\application\app\config\database.php, attention, l'envoi de mail ne marche pas avec le proxy de l'université
+- Configuration des propriétés de l'application : .\properties.ini .
+
+3) S'assurer du fonctionnement d'envoi de Candidature vers Redmine. Pour cela, il faut :
+- Créer un utilisateur avec un mail valide
+- Valider le compte de l'utilisateur de test en cliquant sur le lien de validation envoyé par mail OU modifier le valeur du champ "active" à 1 en base de données dans la table Utilisateurs
+- Se connecter
+- Cliquer sur "Dépôt de candidature"
+- Remplir chaque champs dans "Informations", au moins un diplome, un stage et une pièce jointe (PDF), puis envoyer la candidature
+- Se connecter avec le compte Admin, puis cliquer sur l'onglet "Gérer les candidatures"
+- Voir le détail de la candidature créée juste avant
+- Cliquer sur valider
+- Vérifier que la candidature a bien été envoyée dans Redmine.
+
+Si ce n'est pas le cas, c'est qu'il y a au moins une des propriétés du fichier properties.ini qui est fausse.
