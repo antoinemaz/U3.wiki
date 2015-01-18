@@ -20,7 +20,7 @@
 - Valider le compte de l'utilisateur de test en cliquant sur le lien de validation envoyé par mail OU modifier le valeur du champ "active" à 1 en base de données dans la table Utilisateurs
 - Se connecter
 - Cliquer sur "Dépôt de candidature"
-- Remplir chaque champs dans "Informations", au moins un diplome, un stage et une pièce jointe (PDF), puis envoyer la candidature
+- Remplir chaque champ dans "Informations", au moins un diplôme, un stage et une pièce jointe (PDF), puis envoyer la candidature
 - Se connecter avec le compte Admin, puis cliquer sur l'onglet "Gérer les candidatures"
 - Voir le détail de la candidature créée juste avant
 - Cliquer sur valider
